@@ -18,7 +18,7 @@ L’objectif est d’anticiper la gravité maximale d’un accident à partir de
 
 ## Aperçu de l’application
 
-> `![Interface Streamlit](docs/Interface-streamlit.png)`
+> ![Interface Streamlit](docs/Interface-streamlit.png)
 
 ## Structure du projet
 
